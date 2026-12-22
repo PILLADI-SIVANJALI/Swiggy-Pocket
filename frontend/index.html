@@ -1,0 +1,726 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Swiggy Pocket | Good Food. Happy Pockets.</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <i class="fa-solid fa-wallet"></i>
+
+            <div>
+                <h1>Swiggy Pocket</h1>
+                <p>Good food. Happy pockets.</p>
+            </div>
+        </div>
+
+        <nav class="navbar">
+
+            <a href="#dashboard">
+                <i class="fa-solid fa-house"></i> Dashboard
+            </a>
+
+            <a href="#food">
+                <i class="fa-solid fa-utensils"></i> Food
+            </a>
+
+            <a href="#rewards">
+                <i class="fa-solid fa-gift"></i> Rewards
+            </a>
+
+            <a href="#expenses">
+                <i class="fa-solid fa-receipt"></i> Expenses
+            </a>
+
+            <a href="#profile">
+                <i class="fa-solid fa-user"></i> Profile
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- WELCOME SECTION -->
+    <section class="welcome">
+
+        <div>
+            <h2>Hello, Foodie! 👋</h2>
+            <p>Enjoy delicious food without disturbing your budget.</p>
+        </div>
+
+        <div class="welcome-icon">
+            🍔
+        </div>
+
+    </section>
+
+
+    <!-- MAIN DASHBOARD -->
+    <main class="container">
+
+
+        <!-- DASHBOARD -->
+        <section id="dashboard" class="section">
+
+            <div class="section-heading">
+
+                <h2>
+                    <i class="fa-solid fa-chart-pie"></i>
+                    My Weekly Budget
+                </h2>
+
+                <p>Keep track of your weekly food spending.</p>
+
+            </div>
+
+
+            <!-- BUDGET CARDS -->
+            <div class="budget-cards">
+
+                <div class="budget-card">
+
+                    <div class="card-icon orange-icon">
+                        <i class="fa-solid fa-wallet"></i>
+                    </div>
+
+                    <p>Total Budget</p>
+                    <h2 id="totalBudget">₹0.00</h2>
+
+                </div>
+
+
+                <div class="budget-card">
+
+                    <div class="card-icon red-icon">
+                        <i class="fa-solid fa-money-bill-transfer"></i>
+                    </div>
+
+                    <p>Total Spent</p>
+                    <h2 id="totalSpent">₹0.00</h2>
+
+                </div>
+
+
+                <div class="budget-card">
+
+                    <div class="card-icon green-icon">
+                        <i class="fa-solid fa-piggy-bank"></i>
+                    </div>
+
+                    <p>Remaining Balance</p>
+                    <h2 id="remainingBudget">₹0.00</h2>
+
+                </div>
+
+            </div>
+
+
+            <!-- BUDGET PROGRESS -->
+            <div class="progress-section">
+
+                <div class="progress-heading">
+
+                    <h3>Budget Usage</h3>
+                    <span id="budgetPercentage">0%</span>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div id="progressFill" class="progress-fill"></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- UPDATE BUDGET -->
+            <div class="form-card">
+
+                <h3>
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    Update Weekly Budget
+                </h3>
+
+                <form id="budgetForm">
+
+                    <label for="budgetAmount">
+                        Enter your weekly budget (₹)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="budgetAmount"
+                        placeholder="Example: 500"
+                        min="1"
+                        step="0.01"
+                        required
+                    >
+
+                    <button type="submit">
+                        Update Budget
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- ADD EXPENSE -->
+            <div class="form-card">
+
+                <h3>
+                    <i class="fa-solid fa-circle-plus"></i>
+                    Add New Expense
+                </h3>
+
+                <form id="expenseForm">
+
+                    <label for="expenseAmount">
+                        Expense Amount (₹)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="expenseAmount"
+                        placeholder="Enter amount"
+                        min="0.01"
+                        step="0.01"
+                        required
+                    >
+
+                    <label for="expenseNote">
+                        Reason for Expense
+                    </label>
+
+                    <input
+                        type="text"
+                        id="expenseNote"
+                        placeholder="Example: Lunch, Snacks, Tea..."
+                        maxlength="255"
+                    >
+
+                    <button type="submit">
+                        Add Expense
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOD RECOMMENDATIONS -->
+        <section id="food" class="section">
+
+            <div class="section-heading">
+
+                <h2>
+                    <i class="fa-solid fa-bowl-food"></i>
+                    Affordable Food Recommendations
+                </h2>
+
+                <p>
+                    Find delicious meals within your remaining budget.
+                </p>
+
+            </div>
+
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search meals, restaurants or categories..."
+                >
+
+            </div>
+
+
+            <p id="mealMessage" class="meal-message">
+                Loading meals...
+            </p>
+
+
+            <div id="foodGrid" class="food-grid">
+
+                <!-- Meals will be loaded using JavaScript -->
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- SWIGGY POCKET REWARDS SECTION -->
+        <!-- ================================= -->
+
+        <section id="rewards" class="section">
+
+            <div class="section-heading">
+
+                <h2>
+                    <i class="fa-solid fa-gift"></i>
+                    Swiggy Pocket Rewards
+                </h2>
+
+                <p>
+                    Order more, save more! Get rewarded for your loyalty.
+                </p>
+
+            </div>
+
+
+            <div class="reward-card">
+
+                <div class="reward-header">
+
+                    <div>
+
+                        <span class="reward-tag">
+                            STUDENT SPECIAL REWARD
+                        </span>
+
+                        <h2>
+                            Your 6th Order is on Us!
+                        </h2>
+
+                        <p>
+                            Complete 5 paid orders to unlock up to ₹100 OFF.
+                        </p>
+
+                    </div>
+
+                    <div class="reward-icon">
+                        <i class="fa-solid fa-gift"></i>
+                    </div>
+
+                </div>
+
+
+                <!-- REWARD AMOUNT -->
+                <div class="reward-amount">
+
+                    <span>YOUR REWARD</span>
+
+                    <h1>₹100 OFF</h1>
+
+                    <p>
+                        Get up to ₹100 discount on your next eligible order.
+                    </p>
+
+                </div>
+
+
+                <!-- ORDER PROGRESS -->
+                <div class="reward-progress-section">
+
+                    <div class="reward-progress-heading">
+
+                        <h3>Your Order Progress</h3>
+
+                        <span id="rewardOrdersCount">
+                            0 / 5 Orders
+                        </span>
+
+                    </div>
+
+
+                    <div class="reward-progress-bar">
+
+                        <div
+                            id="rewardProgressFill"
+                            class="reward-progress-fill"
+                            style="width: 0%;"
+                        ></div>
+
+                    </div>
+
+
+                    <p id="rewardProgressText">
+                        Complete 5 paid orders to unlock your reward!
+                    </p>
+
+                </div>
+
+
+                <!-- REWARD STATUS -->
+                <div
+                    id="rewardStatus"
+                    class="reward-status"
+                    aria-live="polite"
+                >
+
+                    <i class="fa-solid fa-circle-info"></i>
+
+                    <span>
+                        Your reward progress will appear here.
+                    </span>
+
+                </div>
+
+
+                <!-- REWARD DETAILS -->
+                <div class="reward-details">
+
+                    <div class="reward-detail-item">
+
+                        <i class="fa-solid fa-bag-shopping"></i>
+
+                        <div>
+                            <h4>Complete 5 Orders</h4>
+
+                            <p>
+                                Place 5 confirmed paid orders.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="reward-detail-item">
+
+                        <i class="fa-solid fa-ticket"></i>
+
+                        <div>
+                            <h4>Unlock ₹100 OFF</h4>
+
+                            <p>
+                                Your next order gets up to ₹100 discount.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="reward-detail-item">
+
+                        <i class="fa-solid fa-rotate"></i>
+
+                        <div>
+                            <h4>Start Again</h4>
+
+                            <p>
+                                Your progress resets after redeeming the reward.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- REDEEM INFORMATION -->
+                <div class="reward-note">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <p id="rewardRedeemInfo">
+                        Your reward becomes available after 5 confirmed paid orders.
+                    </p>
+
+                </div>
+
+
+                <!-- TOTAL REWARDS -->
+                <div class="reward-total">
+
+                    <span>
+                        <i class="fa-solid fa-trophy"></i>
+                        Total Rewards Redeemed
+                    </span>
+
+                    <strong id="totalRewardsRedeemed">0</strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPENSE HISTORY -->
+        <section id="expenses" class="section">
+
+            <div class="section-heading">
+
+                <h2>
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    My Expense History
+                </h2>
+
+                <p>Track where your money goes.</p>
+
+            </div>
+
+
+            <!-- EXPENSE SUMMARY -->
+            <div class="history-summary">
+
+                <div>
+
+                    <p>Total Recorded Expenses</p>
+                    <h2 id="historyTotal">₹0.00</h2>
+
+                </div>
+
+                <div>
+
+                    <p>Number of Expenses</p>
+                    <h2 id="historyCount">0</h2>
+
+                </div>
+
+            </div>
+
+
+            <!-- DATE FILTER -->
+            <div class="filter-card">
+
+                <h3>Filter Expenses by Date</h3>
+
+                <div class="filter-inputs">
+
+                    <div>
+
+                        <label for="startDate">From</label>
+                        <input type="date" id="startDate">
+
+                    </div>
+
+
+                    <div>
+
+                        <label for="endDate">To</label>
+                        <input type="date" id="endDate">
+
+                    </div>
+
+
+                    <button type="button" id="filterExpenses">
+                        Apply Filter
+                    </button>
+
+
+                    <button type="button" id="clearFilter">
+                        Clear
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- EXPENSE TABLE -->
+            <div class="table-container">
+
+                <table class="expense-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Date</th>
+                            <th>Reason</th>
+                            <th>Amount</th>
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="expenseHistoryBody">
+
+                        <tr>
+
+                            <td colspan="4">
+                                Loading expense history...
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROFILE SECTION -->
+        <section id="profile" class="section">
+
+            <div class="section-heading">
+
+                <h2>
+                    <i class="fa-solid fa-user-circle"></i>
+                    My Profile
+                </h2>
+
+                <p>Manage your student account details.</p>
+
+            </div>
+
+
+            <div class="profile-card">
+
+                <div class="profile-avatar">
+
+                    <i class="fa-solid fa-user"></i>
+
+                </div>
+
+
+                <h2 id="profileDisplayName">
+                    Student Name
+                </h2>
+
+                <p id="profileDisplayEmail">
+                    student@example.com
+                </p>
+
+
+                <form id="profileForm">
+
+                    <div class="profile-inputs">
+
+                        <div>
+
+                            <label for="profileName">
+                                Full Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="profileName"
+                                placeholder="Enter your name"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div>
+
+                            <label for="profileEmail">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="profileEmail"
+                                placeholder="Enter your email"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div>
+
+                            <label for="profileCollege">
+                                College Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="profileCollege"
+                                placeholder="Enter your college"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div>
+
+                            <label for="profilePhone">
+                                Phone Number
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="profilePhone"
+                                placeholder="Enter your phone number"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="profile-date">
+
+                        <i class="fa-solid fa-calendar-days"></i>
+
+                        Account Created:
+
+                        <span id="profileCreatedAt">
+                            Not available
+                        </span>
+
+                    </div>
+
+
+                    <button type="submit" id="saveProfile">
+
+                        <i class="fa-solid fa-floppy-disk"></i>
+
+                        Save Profile
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <h2>Swiggy Pocket 🍊</h2>
+
+        <p>Good food. Happy pockets.</p>
+
+        <p>Eat smart, spend smart!</p>
+
+        <p class="copyright">
+            © 2026 Swiggy Pocket. Student Project.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>

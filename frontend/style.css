@@ -1,0 +1,1137 @@
+
+/* =========================================
+   1. GOOGLE FONT
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+
+/* =========================================
+   2. GLOBAL STYLES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #FFF8F0;
+    color: #163B70;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =========================================
+   3. HEADER
+========================================= */
+
+.header {
+    background: #FFFFFF;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    box-shadow: 0 3px 15px rgba(22, 59, 112, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo > i {
+    background: #F47721;
+    color: white;
+    font-size: 25px;
+    padding: 14px;
+    border-radius: 14px;
+}
+
+.logo h1 {
+    color: #F47721;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.logo p {
+    color: #31547D;
+    font-size: 11px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #163B70;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #F47721;
+}
+
+.navbar i {
+    margin-right: 5px;
+}
+
+
+/* =========================================
+   4. WELCOME SECTION
+========================================= */
+
+.welcome {
+    margin: 30px auto;
+    width: 86%;
+    background: linear-gradient(120deg, #F47721, #FF9B50);
+    color: white;
+    padding: 35px 45px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 8px 20px rgba(244, 119, 33, 0.2);
+}
+
+.welcome h2 {
+    font-size: 29px;
+    margin-bottom: 8px;
+}
+
+.welcome p {
+    font-size: 14px;
+}
+
+.welcome-icon {
+    font-size: 65px;
+}
+
+
+/* =========================================
+   5. MAIN CONTAINER
+========================================= */
+
+.container {
+    width: 86%;
+    margin: auto;
+}
+
+.section {
+    margin: 50px 0;
+    scroll-margin-top: 100px;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    color: #163B70;
+    font-size: 24px;
+    margin-bottom: 7px;
+}
+
+.section-heading h2 i {
+    color: #F47721;
+    margin-right: 8px;
+}
+
+.section-heading p {
+    color: #6B7D95;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   6. BUDGET CARDS
+========================================= */
+
+.budget-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 25px;
+}
+
+.budget-card {
+    background: white;
+    padding: 25px;
+    border-radius: 17px;
+    box-shadow: 0 4px 15px rgba(22, 59, 112, 0.07);
+    border: 1px solid #FFE0C2;
+    transition: 0.3s;
+}
+
+.budget-card:hover {
+    transform: translateY(-5px);
+}
+
+.budget-card p {
+    font-size: 13px;
+    color: #6B7D95;
+    margin: 12px 0 5px;
+}
+
+.budget-card h2 {
+    font-size: 25px;
+    color: #163B70;
+}
+
+.card-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+}
+
+.orange-icon {
+    background: #FFF0DF;
+    color: #F47721;
+}
+
+.red-icon {
+    background: #FFE8E5;
+    color: #E45B4F;
+}
+
+.green-icon {
+    background: #E5F7ED;
+    color: #188653;
+}
+
+
+/* =========================================
+   7. BUDGET PROGRESS
+========================================= */
+
+.progress-section {
+    background: white;
+    padding: 25px;
+    border-radius: 17px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(22, 59, 112, 0.07);
+}
+
+.progress-heading {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+.progress-heading h3 {
+    font-size: 15px;
+}
+
+.progress-heading span {
+    color: #F47721;
+    font-weight: 700;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 13px;
+    background: #FFE8D5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #F47721, #FFAD60);
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+
+/* =========================================
+   8. FORMS
+========================================= */
+
+.form-card {
+    background: white;
+    padding: 27px;
+    border-radius: 17px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 15px rgba(22, 59, 112, 0.07);
+    border: 1px solid #FFE8D5;
+}
+
+.form-card h3 {
+    color: #163B70;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.form-card h3 i {
+    color: #F47721;
+    margin-right: 8px;
+}
+
+.form-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    color: #31547D;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #D9E1EB;
+    border-radius: 10px;
+    outline: none;
+    color: #163B70;
+    background: #FFFCF9;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #F47721;
+    box-shadow: 0 0 0 3px rgba(244, 119, 33, 0.10);
+}
+
+input::placeholder {
+    color: #A0AAB8;
+}
+
+
+/* =========================================
+   9. BUTTONS
+========================================= */
+
+button {
+    background: #F47721;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 13px 22px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #D95E0E;
+    transform: translateY(-2px);
+}
+
+.form-card button {
+    margin-top: 7px;
+}
+
+
+/* =========================================
+   10. FOOD SEARCH
+========================================= */
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 1px solid #FFE0C2;
+    border-radius: 12px;
+    padding: 0 16px;
+    margin-bottom: 20px;
+}
+
+.search-box i {
+    color: #F47721;
+}
+
+.search-box input {
+    border: none;
+    box-shadow: none;
+    background: transparent;
+}
+
+.search-box input:focus {
+    box-shadow: none;
+}
+
+.meal-message {
+    color: #6B7D95;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+
+/* =========================================
+   11. FOOD CARDS
+========================================= */
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.food-card {
+    background: white;
+    border-radius: 17px;
+    padding: 22px;
+    border: 1px solid #FFE0C2;
+    box-shadow: 0 4px 15px rgba(22, 59, 112, 0.06);
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(22, 59, 112, 0.12);
+}
+
+.food-icon {
+    background: #FFF0DF;
+    width: 55px;
+    height: 55px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.food-card h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+    color: #163B70;
+}
+
+.restaurant-name {
+    font-size: 12px;
+    color: #6B7D95;
+    margin-bottom: 7px;
+}
+
+.food-price {
+    color: #F47721;
+    font-size: 21px;
+    font-weight: 800;
+    margin: 13px 0;
+}
+
+.ratings {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 11px;
+    color: #31547D;
+    margin-bottom: 14px;
+}
+
+.balance-after {
+    background: #FFF0DF;
+    color: #D95E0E;
+    padding: 10px;
+    border-radius: 9px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   12. SWIGGY POCKET REWARDS
+========================================= */
+
+.reward-card {
+    background: #FFFFFF;
+    border: 1px solid #FFE0C2;
+    border-radius: 20px;
+    padding: 32px;
+    box-shadow: 0 5px 20px rgba(22, 59, 112, 0.07);
+    overflow: hidden;
+    position: relative;
+}
+
+.reward-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: linear-gradient(120deg, #FFF0DF, #FFF9F2);
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.reward-tag {
+    display: inline-block;
+    background: #F47721;
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 7px 12px;
+    border-radius: 20px;
+    margin-bottom: 13px;
+}
+
+.reward-header h2 {
+    color: #163B70;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.reward-header p {
+    color: #6B7D95;
+    font-size: 12px;
+}
+
+.reward-icon {
+    width: 75px;
+    height: 75px;
+    min-width: 75px;
+    background: #F47721;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    font-size: 35px;
+    transform: rotate(5deg);
+}
+
+.reward-amount {
+    text-align: center;
+    padding: 30px 15px;
+    margin: 22px 0;
+    background: #FFFCF9;
+    border: 1px dashed #F47721;
+    border-radius: 15px;
+}
+
+.reward-amount span {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #6B7D95;
+}
+
+.reward-amount h1 {
+    color: #F47721;
+    font-size: 42px;
+    font-weight: 800;
+    margin: 7px 0;
+}
+
+.reward-amount p {
+    color: #6B7D95;
+    font-size: 12px;
+}
+
+.reward-progress-section {
+    padding: 22px;
+    background: #FFFFFF;
+    border: 1px solid #FFE8D5;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.reward-progress-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.reward-progress-heading h3 {
+    color: #163B70;
+    font-size: 15px;
+}
+
+.reward-progress-heading span {
+    color: #F47721;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.reward-progress-bar {
+    width: 100%;
+    height: 15px;
+    background: #FFE8D5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.reward-progress-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #F47721, #FFAD60);
+    border-radius: 20px;
+    transition: width 0.6s ease;
+}
+
+#rewardProgressText {
+    color: #6B7D95;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.reward-status {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    border-radius: 12px;
+    background: #FFF0DF;
+    color: #D95E0E;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+.reward-status i {
+    font-size: 19px;
+}
+
+.reward-status.unlocked {
+    background: #F47721;
+    color: #FFFFFF;
+}
+
+.reward-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.reward-detail-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 17px;
+    background: #FFFCF9;
+    border: 1px solid #FFE8D5;
+    border-radius: 12px;
+}
+
+.reward-detail-item > i {
+    color: #F47721;
+    font-size: 20px;
+    margin-top: 3px;
+}
+
+.reward-detail-item h4 {
+    color: #163B70;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.reward-detail-item p {
+    color: #6B7D95;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.reward-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    background: #FFF0DF;
+    border-radius: 12px;
+    color: #31547D;
+}
+
+.reward-note i {
+    color: #F47721;
+    margin-top: 3px;
+}
+
+.reward-note p {
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.reward-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    margin-top: 20px;
+    border-top: 1px solid #FFE8D5;
+}
+
+.reward-total span {
+    color: #31547D;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.reward-total span i {
+    color: #F47721;
+    margin-right: 6px;
+}
+
+.reward-total strong {
+    background: #FFF0DF;
+    color: #F47721;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-size: 17px;
+}
+
+
+/* =========================================
+   13. EXPENSE HISTORY
+========================================= */
+
+.history-summary {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.history-summary > div {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 5px solid #F47721;
+    box-shadow: 0 4px 15px rgba(22, 59, 112, 0.06);
+}
+
+.history-summary p {
+    color: #6B7D95;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.history-summary h2 {
+    color: #163B70;
+    font-size: 24px;
+}
+
+
+/* =========================================
+   14. DATE FILTER
+========================================= */
+
+.filter-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(22, 59, 112, 0.06);
+}
+
+.filter-card h3 {
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+.filter-inputs {
+    display: flex;
+    align-items: end;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.filter-inputs > div {
+    flex: 1;
+    min-width: 150px;
+}
+
+.filter-inputs label {
+    display: block;
+    margin-bottom: 7px;
+}
+
+.filter-inputs button {
+    padding: 13px 18px;
+}
+
+#clearFilter {
+    background: #31547D;
+}
+
+#clearFilter:hover {
+    background: #163B70;
+}
+
+
+/* =========================================
+   15. EXPENSE TABLE
+========================================= */
+
+.table-container {
+    background: white;
+    border-radius: 15px;
+    overflow-x: auto;
+    box-shadow: 0 4px 15px rgba(22, 59, 112, 0.06);
+}
+
+.expense-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.expense-table thead {
+    background: #FFF0DF;
+}
+
+.expense-table th {
+    padding: 17px;
+    color: #163B70;
+    font-size: 13px;
+    text-align: left;
+}
+
+.expense-table td {
+    padding: 16px 17px;
+    font-size: 13px;
+    color: #31547D;
+    border-bottom: 1px solid #F1F1F1;
+}
+
+.expense-table tbody tr:hover {
+    background: #FFFCF8;
+}
+
+.expense-table td[colspan] {
+    text-align: center;
+    padding: 30px;
+    color: #8996A8;
+}
+
+.delete-btn {
+    background: #FFE8E5;
+    color: #D94B40;
+    padding: 9px 13px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.delete-btn:hover {
+    background: #D94B40;
+    color: white;
+}
+
+
+/* =========================================
+   16. PROFILE SECTION
+========================================= */
+
+.profile-card {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(22, 59, 112, 0.08);
+    border: 1px solid #FFE0C2;
+    text-align: center;
+}
+
+.profile-avatar {
+    width: 90px;
+    height: 90px;
+    background: #FFF0DF;
+    color: #F47721;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+    margin: 0 auto 15px;
+}
+
+.profile-card > h2 {
+    font-size: 21px;
+    color: #163B70;
+}
+
+.profile-card > p {
+    color: #6B7D95;
+    font-size: 13px;
+    margin-top: 5px;
+    margin-bottom: 28px;
+}
+
+.profile-inputs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    text-align: left;
+}
+
+.profile-inputs > div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.profile-date {
+    background: #FFF0DF;
+    color: #31547D;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 25px 0;
+    font-size: 12px;
+}
+
+.profile-date i {
+    color: #F47721;
+    margin-right: 7px;
+}
+
+.profile-card button {
+    width: 100%;
+}
+
+
+/* =========================================
+   17. FOOTER
+========================================= */
+
+.footer {
+    background: #163B70;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 60px;
+}
+
+.footer h2 {
+    color: #FF9B50;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.footer p {
+    font-size: 12px;
+    margin-bottom: 7px;
+    color: #E0E9F5;
+}
+
+.footer .copyright {
+    margin-top: 18px;
+    color: #B7C9DF;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   18. RESPONSIVE DESIGN - TABLETS
+========================================= */
+
+@media (max-width: 900px) {
+
+    .header {
+        justify-content: center;
+    }
+
+    .navbar {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .budget-cards,
+    .food-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome,
+    .container {
+        width: 92%;
+    }
+
+    .reward-details {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================================
+   19. RESPONSIVE DESIGN - MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 15px;
+    }
+
+    .logo h1 {
+        font-size: 19px;
+    }
+
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 11px;
+    }
+
+    .welcome {
+        padding: 25px;
+        margin: 20px auto;
+    }
+
+    .welcome h2 {
+        font-size: 21px;
+    }
+
+    .welcome p {
+        font-size: 11px;
+    }
+
+    .welcome-icon {
+        font-size: 42px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .section-heading h2 {
+        font-size: 20px;
+    }
+
+    .budget-cards,
+    .food-grid,
+    .history-summary,
+    .profile-inputs {
+        grid-template-columns: 1fr;
+    }
+
+    .budget-card {
+        padding: 20px;
+    }
+
+    .form-card,
+    .filter-card {
+        padding: 20px;
+    }
+
+    .filter-inputs {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-inputs > div {
+        width: 100%;
+    }
+
+    .profile-card {
+        padding: 23px 18px;
+    }
+
+    .reward-card {
+        padding: 17px;
+    }
+
+    .reward-header {
+        padding: 18px;
+    }
+
+    .reward-header h2 {
+        font-size: 18px;
+    }
+
+    .reward-header p {
+        font-size: 11px;
+    }
+
+    .reward-icon {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+        font-size: 22px;
+        border-radius: 13px;
+    }
+
+    .reward-amount h1 {
+        font-size: 34px;
+    }
+
+    .reward-progress-section {
+        padding: 16px;
+    }
+
+    .reward-progress-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .reward-details {
+        grid-template-columns: 1fr;
+    }
+
+    .reward-total span {
+        font-size: 10px;
+    }
+
+}
+
+/* =========================================
+   ORDER BUTTON
+========================================= */
+
+.order-btn {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #F47721;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.order-btn:hover {
+    background: #163B70;
+    transform: translateY(-2px);
+}
+
+.order-btn i {
+    margin-right: 7px;
+}
